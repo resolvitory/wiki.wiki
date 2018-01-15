@@ -1,4 +1,4 @@
-### Randomizes SVD
+### Randomized SVD
 
 ### Nonlinear coefficient optimization
 
