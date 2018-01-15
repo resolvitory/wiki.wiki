@@ -1,0 +1,1 @@
+Care needs to be taken that the discrete inner product relates back to the continuous one, by getting the grid weighting right.
