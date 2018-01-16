@@ -1,3 +1,0 @@
-### ARPACK
-
-### Timestepping approaches
