@@ -3,6 +3,11 @@ Tutorials
 * [Grid weighting](https://github.com/resolvitory/wiki/wiki/Inner-products-and-discrete-grid-weighting)
 * [Nonlinear terms](https://github.com/resolvitory/wiki/wiki/Calculation-of-the-nonlinear-terms)
 
+Theory
+* [Fundamental principles](https://github.com/resolvitory/wiki/wiki/Fundamental-principles)
+* [Relation to DMD](https://github.com/resolvitory/wiki/wiki/Relation-to-Dynamic-Mode-Decomposition)
+* [Relation to Koopman modes](https://github.com/resolvitory/wiki/wiki/Relation-to-Koopman-modes)
+
 [Flow estimation](https://github.com/resolvitory/wiki/wiki/Flow-estimation)
 
 Canonical flows
