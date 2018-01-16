@@ -26,3 +26,4 @@ Complex geometries
 [Contributing](https://github.com/resolvitory/wiki/wiki/contributing)
 * [Contributing to the wiki](https://github.com/resolvitory/wiki/wiki/contributing#contributing-to-the-wiki)
 * [Contributing code](https://github.com/resolvitory/wiki/wiki/contributing#contributing-code)
+* [Wiki guidelines and tips](https://github.com/resolvitory/wiki/wiki/Guidelines-and-tips-to-using-the-wiki)
